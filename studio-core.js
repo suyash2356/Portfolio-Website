@@ -53,7 +53,8 @@
         { id: 'prediction', name: 'Regression and prediction', test: (p, h) => /regression|predict|forecast|severity/.test(h) },
         { id: 'rl', name: 'Reinforcement learning', test: (p, h) => /reinforcement|q-learning|dqn|cartpole/.test(h) },
         { id: 'basics', name: 'Fundamentals', test: (p, h) => /sigmoid|from scratch|fundamental|mnist|hand sign|gradient descent/.test(h) },
-        { id: 'eda', name: 'Data analysis', test: (p) => p.category === 'eda' }
+        { id: 'eda', name: 'Data analysis', test: (p) => p.category === 'eda' },
+        { id: 'games', name: 'Games', test: (p, h) => /sudoku|ncm|next concept modeling|game/.test(h) }
     ];
     all.forEach((p) => {
         const h = [p.title, p.topic, (p.tags || []).join(' '), (p.algorithms || []).join(' ')].join(' ').toLowerCase();
