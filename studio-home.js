@@ -82,7 +82,7 @@
                 ['Rg', 'Regression', ['regression'], ['Linear Regression (Simple & Multiple)', 'Logistic Regression (Classification)', 'Ridge (L2) & Lasso (L1) Regularization', 'Polynomial Regression', 'Cost Function (MSE, Gradient Descent)', 'Model Evaluation (R², RMSE, MAE)']],
                 ['Km', 'Clustering', ['clustering', 'k-means'], ['K-Means Algorithm', 'Elbow Method & WCSS', 'Silhouette Score Analysis', 'K-Means++ Initialization', 'Centroid Convergence & Distance Metrics']],
                 ['An', 'Anomaly detection', ['anomaly'], ['Isolation Forest', 'Unsupervised Outlier Detection', 'Contamination Threshold Tuning', 'Anomaly Scoring', 'Credit Card Fraud & Outlier Filtering']],
-                ['Rc', 'Recommenders', ['recommend'], ['Collaborative Filtering (User-Item, Item-Item)', 'Pearson Correlation Matrix', 'Content-Based Filtering (TF-IDF)', 'Cosine Similarity Metrics', 'Cold Start & Sparsity Handling']],
+                ['Rc', 'Recommenders', ['recommendation system'], ["recommend"], ['Collaborative Filtering (User-Item, Item-Item)', 'Pearson Correlation Matrix', 'Content-Based Filtering (TF-IDF)', 'Cosine Similarity Metrics', 'Cold Start & Sparsity Handling']],
                 ['Pc', 'PCA', ['pca'], ['Dimensionality Reduction', 'Eigenvectors & Eigenvalues', 'Covariance Matrix Decomposition', 'Explained Variance Ratio', 'Feature Compression & Visualization']]
             ]
         },
@@ -796,7 +796,7 @@
             if (cached) {
                 hasRendered = renderContributions(JSON.parse(cached));
             }
-        } catch (_) {}
+        } catch (_) { }
 
         // 2. Fetch fresh live data from GitHub API
         try {
@@ -806,7 +806,7 @@
             if (renderContributions(j)) {
                 try {
                     localStorage.setItem('studio_gh_activity_' + CONFIG.githubUser, JSON.stringify(j));
-                } catch (_) {}
+                } catch (_) { }
             }
         } catch (e) {
             if (!hasRendered) {

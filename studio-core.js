@@ -45,7 +45,7 @@
     const TOPICS = [
         { id: 'vision', name: 'Computer vision', test: (p, h) => /computer vision|\bcnn\b|resnet|yolo|efficientnet|vgg|\bimages?\b|opencv|segmentation|face recognition/.test(h) },
         { id: 'language', name: 'Language and text', test: (p, h) => /\bnlp\b|glove|embedding|tf-idf|sentence transformer|word vector/.test(h) },
-        { id: 'recsys', name: 'Recommenders', test: (p, h) => /recommendation|collaborative filtering/.test(h) },
+        { id: 'recsys', name: 'Recommendation', test: (p, h) => /recommendation|collaborative filtering|recommend|recommender|recsys|recommendation system/.test(h) },
         { id: 'markets', name: 'Markets and time series', test: (p, h) => /stock|aapl|time series|trading/.test(h) },
         { id: 'health', name: 'Health', test: (p, h) => /health|stroke|skin|cancer|covid|depression|medical/.test(h) },
         { id: 'earth', name: 'Earth and agriculture', test: (p, h) => /remote sensing|sentinel|crop|plant|agricultur|satellite/.test(h) },
